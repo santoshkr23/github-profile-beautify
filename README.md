@@ -38,7 +38,7 @@ Use find and replace (Ctrl+H in VS Code or Notepad++) before pasting, or edit on
 |---|---|---|
 | `YOUR_USERNAME` | your GitHub username | `santoshkr23` |
 | `YOUR_NAME` | your name, `%20` for spaces | `Santosh%20Kumar` |
-| `YOUR_TAGLINE` | a short line, `%20` for spaces | `Data%20Engineer` |
+| `YOUR_TAGLINE` | a short line, `%20` for spaces, no `&` (write "and") | `Data%20Engineer` |
 | `YOUR_REPO_1` … `YOUR_REPO_4` | repos you want to show | `price-compare` |
 
 Then change:

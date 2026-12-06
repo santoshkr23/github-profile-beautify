@@ -2,7 +2,7 @@
   Replace these words everywhere in this file (Ctrl+H in any editor):
     YOUR_USERNAME   your GitHub username, e.g. santoshkr23
     YOUR_NAME       your name, e.g. Santosh Kumar  (in the banner use %20 for spaces: Santosh%20Kumar)
-    YOUR_TAGLINE    a short line under your name   (use %20 for spaces)
+    YOUR_TAGLINE    a short line under your name   (use %20 for spaces, and write "and" instead of &)
     YOUR_REPO_1..4  the names of 4 repos you want to show
   Then edit the intro, the bullet points, the contact badges and the tech stack.
 -->
